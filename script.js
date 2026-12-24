@@ -29,5 +29,5 @@ for (let g = 1; g < 5; g++) {
     }
 
     console.log("Generation", g, newgen);
-    cell = newgen;
+    cell = newgen
 }
