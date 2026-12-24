@@ -1,7 +1,10 @@
 let input = prompt("enter an array with 0s and 1s: ");
 let cell = input.split("").map(Number)
 console.log(cell)
-for (let g = 1; g < 5; g++) {
+
+let n = prompt("enter how many generation?")
+
+for (let g = 0; g < n; g++) {
 
     let newgen = [];
 
@@ -22,12 +25,17 @@ for (let g = 1; g < 5; g++) {
             let square = document.createElement("div")
 			square.className = "cell1"
 			document.body.appendChild(square)
+            newgen.push(1)
         } else {
             let square = document.createElement("div")
 			square.className = "cell2"
 			document.body.appendChild(square)
+            newgen.push(0)
         }
     }
+    let blank = document.createElement("div")
+    blank.className = "blank"
+    document.body.appendChild(blank)
 
     console.log("Generation", g, newgen);
     cell = newgen
