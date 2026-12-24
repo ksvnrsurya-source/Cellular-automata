@@ -1,5 +1,6 @@
-let cell = [1, 0, 1, 0, 0];
-
+let input = prompt("enter an array with 0s and 1s: ");
+let cell = input.split("").map(Number)
+console.log(cell)
 for (let g = 1; g < 5; g++) {
 
     let newgen = [];
