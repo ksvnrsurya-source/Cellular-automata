@@ -5,7 +5,8 @@ console.log(cell)
 let n = prompt("enter how many generation?")
 
 for (let g = 0; g < n; g++) {
-
+    // we add this hear because, Every generation gets a fresh empty array.
+    //one thing to remeber is for each every generation for loop loops thorw each element in the cell array
     let newgen = [];
 
     for (let i = 0; i < cell.length; i++) {
@@ -33,6 +34,7 @@ for (let g = 0; g < n; g++) {
             newgen.push(0)
         }
     }
+    //once an generation is over it creats an blank div which is white so we can't see it
     let blank = document.createElement("div")
     blank.className = "blank"
     document.body.appendChild(blank)
