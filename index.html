@@ -1,16 +1,37 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Cellular Automata</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
     <h1>Cellular Automata</h1>
 
-    <script src="script.js"></script>
+    <!-- Input for initial cells -->
+    <label for="inputText">Enter your cells (0s and 1s):</label>
 
-    
+    <input
+        type="text"
+        id="inputText"
+        placeholder="Example: 10101"
+    >
+
+    <!-- Button to start simulation -->
+    <button id="botten">Generate</button>
+
+    <!-- Container for cellular world -->
+    <div id="world"></div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
 
 </body>
 </html>
